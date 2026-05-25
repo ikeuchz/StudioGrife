@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cadastro | Studio Grife</title>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a class="brand" href="index.php">
+        Studio <span>Grife</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.php#servicos">Serviços</a>
+        <a href="index.php#equipe">Equipe</a>
+        <a href="index.php#contato">Contato</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="nav-cta nav-cta-outline" href="login.php">
+          Logar
+        </a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main class="login-page">
+
+    <section class="login-card">
+
+      <p class="eyebrow">
+        CLIENTES
+      </p>
+
+      <h1>
+        Cadastro rápido
+      </h1>
+
+      <p class="login-text">
+        Crie sua conta para acessar o sistema e agendar horários no Studio Grife.
+      </p>
+
+      <form action="backend/cadastrar_cliente.php" method="POST" class="login-form">
+
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Nome completo"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email@exemplo.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone</label>
+
+          <input
+            type="text"
+            id="telefone"
+            name="telefone"
+            placeholder="(00) 00000-0000"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="senha">Senha</label>
+
+          <input
+            type="password"
+            id="senha"
+            name="senha"
+            placeholder="Digite sua senha"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn-submit">
+          Cadastrar
+        </button>
+
+      </form>
+
+      <p class="login-footer">
+        Já possui cadastro?
+        <a href="login.php">
+          Entrar na conta
+        </a>
+      </p>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
